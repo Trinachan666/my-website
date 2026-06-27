@@ -1,0 +1,1288 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>金癸膏植物饮料 | 草本精华 日常滋养</title>
+  <meta name="description" content="金癸膏植物饮料，300g 草本精华，适合熬夜劳累、作息紊乱、长期忙碌人群的日常温和滋养。">
+  <style>
+    :root {
+      --red: #8f1513;
+      --deep-red: #5f0b09;
+      --gold: #d6a95f;
+      --ink: #2a1712;
+      --muted: #785f55;
+      --cream: #fff3dc;
+      --paper: #fff9ec;
+      --white: #fffdf8;
+      --shadow: 0 22px 55px rgba(67, 19, 13, .18);
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--paper);
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif;
+      line-height: 1.65;
+      background:
+        radial-gradient(circle at 8% 8%, rgba(214, 169, 95, .16), transparent 28rem),
+        linear-gradient(180deg, #fff9ec 0%, #fff1d8 48%, #fffaf1 100%);
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(82, 10, 8, .88);
+      color: #fff6e8;
+      border-bottom: 1px solid rgba(214, 169, 95, .3);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav {
+      width: min(1160px, calc(100% - 36px));
+      height: 64px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: 0;
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 236, 190, .8);
+      border-radius: 50%;
+      color: #ffe8ae;
+      font-family: Georgia, serif;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+    }
+
+    .nav-links a {
+      opacity: .92;
+    }
+
+    .nav-links a:hover {
+      color: #ffe2a1;
+    }
+
+    .nav-cta {
+      padding: 7px 14px;
+      border: 1px solid rgba(255, 228, 171, .78);
+      border-radius: 999px;
+      color: #ffe8ae;
+    }
+
+    .hero {
+      min-height: 690px;
+      display: grid;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(55, 8, 6, .88) 0%, rgba(93, 11, 9, .62) 46%, rgba(55, 8, 6, .1) 100%),
+        url("assets/hero-product.jpg") 72% 42% / cover no-repeat;
+      color: #fffaf0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 88px;
+      background: linear-gradient(180deg, transparent, var(--paper));
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      width: min(1160px, calc(100% - 36px));
+      margin: 0 auto;
+      padding: 96px 0 128px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #ffe6ae;
+      font-size: 14px;
+      letter-spacing: 0;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow::before,
+    .eyebrow::after {
+      content: "";
+      width: 36px;
+      height: 1px;
+      background: currentColor;
+      opacity: .75;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 660px;
+      font-size: clamp(46px, 8vw, 92px);
+      line-height: .98;
+      letter-spacing: 0;
+      font-family: Georgia, "STSong", serif;
+      text-shadow: 0 12px 38px rgba(0, 0, 0, .35);
+    }
+
+    .hero-copy {
+      max-width: 560px;
+      margin: 26px 0 30px;
+      font-size: 18px;
+      color: #fff1d2;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button.primary {
+      background: linear-gradient(135deg, #f4d48d, #bd7d32);
+      color: #4b120b;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, .24);
+    }
+
+    .button.ghost {
+      color: #fff5df;
+      border-color: rgba(255, 231, 179, .72);
+      background: rgba(255, 255, 255, .06);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 560px;
+      margin-top: 38px;
+    }
+
+    .stat {
+      padding: 14px;
+      border: 1px solid rgba(255, 230, 174, .32);
+      background: rgba(255, 250, 240, .09);
+      border-radius: var(--radius);
+    }
+
+    .stat strong {
+      display: block;
+      color: #ffe3a2;
+      font-size: 22px;
+      line-height: 1.2;
+    }
+
+    .stat span {
+      display: block;
+      margin-top: 4px;
+      color: #f8e3bd;
+      font-size: 13px;
+    }
+
+    main {
+      overflow: hidden;
+    }
+
+    .section {
+      width: min(1160px, calc(100% - 36px));
+      margin: 0 auto;
+      padding: 72px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .section-title .kicker {
+      color: var(--red);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 8px 0 10px;
+      color: var(--ink);
+      font-size: clamp(28px, 4vw, 46px);
+      line-height: 1.15;
+      letter-spacing: 0;
+      font-family: Georgia, "STSong", serif;
+    }
+
+    .section-title p {
+      max-width: 720px;
+      margin: 0 auto;
+      color: var(--muted);
+    }
+
+    .scenario-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .classic-panel {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 30px;
+      align-items: stretch;
+    }
+
+    .classic-quote {
+      min-height: 420px;
+      padding: 34px;
+      color: #fff4df;
+      background:
+        linear-gradient(180deg, rgba(90, 10, 8, .72), rgba(90, 10, 8, .94)),
+        url("assets/tone.jpg") center / cover no-repeat;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .classic-quote .seal {
+      width: 72px;
+      height: 72px;
+      display: grid;
+      place-items: center;
+      margin-bottom: auto;
+      border: 1px solid rgba(255, 226, 168, .78);
+      border-radius: 50%;
+      color: #ffe4a6;
+      font-size: 28px;
+      font-family: Georgia, "STSong", serif;
+      background: rgba(255, 245, 218, .08);
+    }
+
+    .classic-quote blockquote {
+      margin: 0;
+      font-family: Georgia, "STSong", serif;
+      font-size: clamp(24px, 3vw, 38px);
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+
+    .classic-quote cite {
+      display: block;
+      margin-top: 18px;
+      color: #f5dca9;
+      font-style: normal;
+      font-size: 14px;
+    }
+
+    .classic-copy {
+      padding: 34px;
+      border-radius: var(--radius);
+      background: #fffdf8;
+      border: 1px solid rgba(143, 21, 19, .12);
+      box-shadow: 0 14px 36px rgba(73, 25, 14, .08);
+    }
+
+    .classic-copy h3 {
+      margin: 0 0 14px;
+      color: #54120f;
+      font-size: 28px;
+      line-height: 1.25;
+      font-family: Georgia, "STSong", serif;
+    }
+
+    .classic-copy p {
+      margin: 0 0 14px;
+      color: var(--muted);
+    }
+
+    .classic-points {
+      display: grid;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .classic-point {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 12px;
+      align-items: start;
+      padding: 14px;
+      border-radius: var(--radius);
+      background: #fff5e4;
+    }
+
+    .classic-point span {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: #ffe2a3;
+      background: var(--red);
+      font-family: Georgia, serif;
+    }
+
+    .classic-point strong {
+      display: block;
+      color: #54120f;
+      margin-bottom: 2px;
+    }
+
+    .classic-point small {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .scenario {
+      min-height: 150px;
+      padding: 22px 16px;
+      text-align: center;
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, .72);
+      border: 1px solid rgba(143, 21, 19, .12);
+      box-shadow: 0 10px 30px rgba(83, 28, 17, .08);
+    }
+
+    .scenario .icon {
+      width: 54px;
+      height: 54px;
+      margin: 0 auto 12px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #8f1513;
+      color: #ffe3a2;
+      font-size: 24px;
+      font-family: Georgia, serif;
+    }
+
+    .scenario h3,
+    .info-card h3,
+    .feature h3,
+    .product-copy h3,
+    .article h3 {
+      margin: 0 0 8px;
+      font-size: 19px;
+      line-height: 1.35;
+      color: #54120f;
+    }
+
+    .scenario p,
+    .info-card p,
+    .feature p,
+    .product-copy p,
+    .article p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .banner {
+      color: #fff6e4;
+      background:
+        linear-gradient(90deg, rgba(90, 13, 11, .94), rgba(141, 38, 23, .76)),
+        url("assets/lifestyle.jpg") center / cover no-repeat;
+    }
+
+    .banner-inner {
+      width: min(1160px, calc(100% - 36px));
+      margin: 0 auto;
+      padding: 54px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .banner h2 {
+      color: #fff6e4;
+      margin: 0;
+    }
+
+    .banner p {
+      margin: 8px 0 0;
+      color: #f9dfb0;
+    }
+
+    .product-showcase {
+      display: grid;
+      grid-template-columns: 1.04fr .96fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .desire {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 26px;
+    }
+
+    .desire-card {
+      padding: 20px;
+      border-radius: var(--radius);
+      background: linear-gradient(180deg, #fffdf8, #fff1d6);
+      border: 1px solid rgba(143, 21, 19, .13);
+      box-shadow: 0 12px 28px rgba(73, 25, 14, .08);
+    }
+
+    .desire-card strong {
+      display: block;
+      color: #54120f;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .desire-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .product-media {
+      position: relative;
+    }
+
+    .product-media img {
+      width: 100%;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .badge {
+      position: absolute;
+      right: 18px;
+      bottom: 18px;
+      width: 132px;
+      height: 132px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      border-radius: 50%;
+      color: #54120f;
+      background: linear-gradient(135deg, #ffe8b6, #d5a25e);
+      border: 1px solid rgba(98, 33, 15, .18);
+      box-shadow: 0 16px 35px rgba(79, 25, 14, .2);
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .product-copy {
+      padding: 10px 0;
+    }
+
+    .product-copy .lead {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .spec-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 24px 0;
+    }
+
+    .spec {
+      padding: 14px 16px;
+      background: #fffdfa;
+      border: 1px solid rgba(143, 21, 19, .12);
+      border-radius: var(--radius);
+    }
+
+    .spec span {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .spec strong {
+      display: block;
+      margin-top: 2px;
+      color: #54120f;
+      font-size: 18px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .formula {
+      background: linear-gradient(180deg, #fff9ec 0%, #f7e4c2 100%);
+    }
+
+    .formula-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .formula-card {
+      min-height: 260px;
+      padding: 26px;
+      border-radius: var(--radius);
+      color: #fff6e5;
+      background:
+        linear-gradient(180deg, rgba(92, 11, 9, .24), rgba(92, 11, 9, .9)),
+        url("assets/hero-product.jpg") center / cover no-repeat;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .formula-card:nth-child(2) {
+      background:
+        linear-gradient(180deg, rgba(92, 11, 9, .2), rgba(92, 11, 9, .9)),
+        url("assets/usage.jpg") center / cover no-repeat;
+    }
+
+    .formula-card:nth-child(3) {
+      background:
+        linear-gradient(180deg, rgba(92, 11, 9, .2), rgba(92, 11, 9, .9)),
+        url("assets/lifestyle.jpg") center / cover no-repeat;
+    }
+
+    .formula-card h3 {
+      margin: 0 0 8px;
+      color: #ffe5a8;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+
+    .formula-card p {
+      margin: 0;
+      color: #f7dfb9;
+      font-size: 14px;
+    }
+
+    .feature {
+      padding: 24px;
+      background: #fffdf8;
+      border-radius: var(--radius);
+      border: 1px solid rgba(143, 21, 19, .12);
+      box-shadow: 0 14px 34px rgba(73, 25, 14, .08);
+    }
+
+    .feature .num {
+      color: var(--gold);
+      font-size: 32px;
+      font-family: Georgia, serif;
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .split img {
+      width: 100%;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .steps {
+      display: grid;
+      gap: 16px;
+    }
+
+    .step {
+      display: grid;
+      grid-template-columns: 62px 1fr;
+      gap: 16px;
+      align-items: start;
+      padding: 18px;
+      background: rgba(255, 255, 255, .74);
+      border: 1px solid rgba(143, 21, 19, .12);
+      border-radius: var(--radius);
+    }
+
+    .step strong {
+      width: 62px;
+      height: 62px;
+      display: grid;
+      place-items: center;
+      color: #ffe5ad;
+      background: var(--red);
+      border-radius: 50%;
+      font-family: Georgia, serif;
+      font-size: 18px;
+    }
+
+    .step h3 {
+      margin: 0 0 4px;
+      color: #54120f;
+      font-size: 18px;
+    }
+
+    .step p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .proof {
+      background: linear-gradient(180deg, #7a120f 0%, #5c0b09 100%);
+      color: #fff5df;
+    }
+
+    .proof .section-title h2,
+    .proof .section-title .kicker {
+      color: #ffe3a2;
+    }
+
+    .proof .section-title p {
+      color: #f3d7aa;
+    }
+
+    .proof-grid {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .proof-grid img {
+      border-radius: var(--radius);
+      box-shadow: 0 22px 60px rgba(0, 0, 0, .26);
+      max-height: 620px;
+      width: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .proof-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .proof-item {
+      padding: 20px;
+      border-radius: var(--radius);
+      background: rgba(255, 246, 226, .08);
+      border: 1px solid rgba(255, 225, 159, .22);
+    }
+
+    .proof-item strong {
+      display: block;
+      color: #ffe5a8;
+      margin-bottom: 6px;
+    }
+
+    .proof-item span {
+      color: #f3d7aa;
+      font-size: 14px;
+    }
+
+    .articles {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+
+    .article {
+      display: grid;
+      grid-template-columns: 190px 1fr;
+      gap: 20px;
+      align-items: center;
+      padding: 18px;
+      background: #fffdf8;
+      border: 1px solid rgba(143, 21, 19, .12);
+      border-radius: var(--radius);
+      box-shadow: 0 12px 30px rgba(73, 25, 14, .07);
+    }
+
+    .article img {
+      width: 100%;
+      height: 150px;
+      border-radius: var(--radius);
+      object-fit: cover;
+    }
+
+    .cta {
+      background:
+        linear-gradient(90deg, rgba(93, 11, 9, .93), rgba(143, 21, 19, .78)),
+        url("assets/tone.jpg") center / cover no-repeat;
+      color: #fff8eb;
+    }
+
+    .cta-inner {
+      width: min(980px, calc(100% - 36px));
+      margin: 0 auto;
+      padding: 74px 0;
+      text-align: center;
+    }
+
+    .cta h2 {
+      color: #fff8eb;
+      margin-top: 0;
+    }
+
+    .cta p {
+      max-width: 720px;
+      margin: 0 auto 26px;
+      color: #f7dbae;
+    }
+
+    .qr-box {
+      width: min(360px, 100%);
+      margin: 28px auto 0;
+      padding: 18px;
+      border-radius: var(--radius);
+      background: rgba(255, 250, 240, .1);
+      border: 1px solid rgba(255, 228, 171, .36);
+      color: #ffe7b7;
+      font-size: 14px;
+    }
+
+    .consult-flow {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      max-width: 860px;
+      margin: 30px auto 0;
+    }
+
+    .consult-flow div {
+      padding: 16px;
+      border-radius: var(--radius);
+      background: rgba(255, 250, 240, .1);
+      border: 1px solid rgba(255, 228, 171, .28);
+      color: #f7dcad;
+      font-size: 14px;
+    }
+
+    footer {
+      padding: 26px 18px;
+      text-align: center;
+      color: #7b5a4e;
+      font-size: 13px;
+      background: #fff7e8;
+    }
+
+    .compliance {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 920px) {
+      .nav {
+        height: auto;
+        padding: 12px 0;
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+      }
+
+      .hero {
+        min-height: 620px;
+        background:
+          linear-gradient(180deg, rgba(55, 8, 6, .86) 0%, rgba(93, 11, 9, .64) 54%, rgba(55, 8, 6, .1) 100%),
+          url("assets/hero-product.jpg") center / cover no-repeat;
+      }
+
+      .hero-inner {
+        padding: 76px 0 112px;
+      }
+
+      .scenario-grid,
+      .features,
+      .proof-list,
+      .desire,
+      .formula-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .product-showcase,
+      .split,
+      .proof-grid,
+      .articles,
+      .classic-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .banner-inner {
+        display: block;
+      }
+
+      .banner .button {
+        margin-top: 20px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav {
+        width: min(100% - 24px, 520px);
+        justify-content: center;
+      }
+
+      .brand {
+        font-size: 15px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        min-height: 830px;
+        background:
+          linear-gradient(180deg, rgba(55, 8, 6, .82) 0%, rgba(93, 11, 9, .68) 56%, rgba(55, 8, 6, .16) 100%),
+          url("assets/hero-product.jpg") 58% top / cover no-repeat;
+      }
+
+      .hero-inner,
+      .section,
+      .banner-inner,
+      .cta-inner {
+        width: min(100% - 24px, 520px);
+      }
+
+      .hero-copy {
+        font-size: 16px;
+      }
+
+      .hero-actions,
+      .hero-stats {
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      .hero-stats {
+        margin-top: 28px;
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      .section {
+        padding: 52px 0;
+      }
+
+      .scenario-grid,
+      .features,
+      .proof-list,
+      .spec-list,
+      .desire,
+      .formula-grid,
+      .consult-flow {
+        grid-template-columns: 1fr;
+      }
+
+      .classic-quote,
+      .classic-copy {
+        padding: 24px;
+      }
+
+      .classic-quote {
+        min-height: 360px;
+      }
+
+      .scenario {
+        min-height: auto;
+        display: grid;
+        grid-template-columns: 60px 1fr;
+        gap: 12px;
+        text-align: left;
+        align-items: center;
+      }
+
+      .scenario .icon {
+        margin: 0;
+      }
+
+      .badge {
+        width: 104px;
+        height: 104px;
+        right: 12px;
+        bottom: 12px;
+        font-size: 14px;
+      }
+
+      .article {
+        grid-template-columns: 1fr;
+      }
+
+      .article img {
+        height: 210px;
+      }
+
+      .step {
+        grid-template-columns: 48px 1fr;
+      }
+
+      .step strong {
+        width: 48px;
+        height: 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="金癸膏首页">
+        <span class="brand-mark">金</span>
+        <span>金癸膏植物饮料</span>
+      </a>
+      <div class="nav-links">
+        <a href="#scenes">适用场景</a>
+        <a href="#product">产品介绍</a>
+        <a href="#usage">冲调方法</a>
+        <a href="#proof">检测背书</a>
+        <a class="nav-cta" href="#contact">添加微信</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="金癸膏首屏">
+      <div class="hero-inner">
+        <div class="eyebrow">草本精华 · 日常滋养</div>
+        <h1>金癸膏植物饮料</h1>
+        <p class="hero-copy">为长期忙碌、熬夜劳累、作息不规律的人群准备的一杯温润草本饮。一次 10g，温水冲调，让日常养护变得简单、稳定、可坚持。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#contact">领取专属饮用建议</a>
+          <a class="button ghost" href="#product">了解产品</a>
+        </div>
+        <div class="hero-stats" aria-label="产品规格">
+          <div class="stat"><strong>300g</strong><span>每盒净含量</span></div>
+          <div class="stat"><strong>18个月</strong><span>资料标注保质期</span></div>
+          <div class="stat"><strong>10g/次</strong><span>温水冲调更方便</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="scenes">
+      <div class="section-title">
+        <div class="kicker">CLASSIC ORIGIN</div>
+        <h2>从《黄帝内经》理解“天癸”</h2>
+        <p>金癸膏的核心表达，不只是“补一补”，而是围绕古人讲的生命节律、精力根基与由内而外的滋养逻辑。</p>
+      </div>
+      <div class="classic-panel">
+        <div class="classic-quote">
+          <div class="seal">癸</div>
+          <blockquote>二七而天癸至，任脉通，太冲脉盛。</blockquote>
+          <cite>出处：《黄帝内经·素问·上古天真论》</cite>
+        </div>
+        <div class="classic-copy">
+          <h3>“天癸”，是古人理解生命盛衰的关键词</h3>
+          <p>《黄帝内经》在讲女子生命节律时提到：女子二七，天癸至；七七，天癸竭。它用“天癸”来描述人体从成长、成熟到逐渐衰退的内在节律。</p>
+          <p>换成今天更容易理解的话：天癸不是一个单一器官，也不是一个神秘概念，它更像古人对“精力、周期、气色、年轻状态与生命根基”的整体描述。</p>
+          <p>金癸膏的产品故事，正是围绕“养护天癸、内养根本、外显状态”来建立：不追求短期刺激，而是把日常滋养做成一杯可以坚持的草本饮。</p>
+          <div class="classic-points">
+            <div class="classic-point"><span>本</span><div><strong>先养根本</strong><small>从日常饮用和作息习惯入手，减少长期消耗感。</small></div></div>
+            <div class="classic-point"><span>润</span><div><strong>温润不燥</strong><small>用温水冲调，适合不爱冰饮、想做长期养护的人。</small></div></div>
+            <div class="classic-point"><span>养</span><div><strong>由内而外</strong><small>把气色、精力、状态管理放在一个更完整的生活场景里。</small></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <div class="kicker">SCENARIO</div>
+        <h2>现代人的“天癸亏耗感”，往往藏在日常里</h2>
+        <p>熬夜、焦虑、长期疲劳、气色暗淡、作息混乱，不一定是一天造成的，也很难靠一次补给解决。客户真正需要的是一个能坚持的日常养护方案。</p>
+      </div>
+      <div class="scenario-grid">
+        <article class="scenario">
+          <div class="icon">01</div>
+          <div>
+            <h3>熬夜之后</h3>
+            <p>工作、带娃、赶项目后，想用温热饮品把状态慢慢拉回来。</p>
+          </div>
+        </article>
+        <article class="scenario">
+          <div class="icon">02</div>
+          <div>
+            <h3>长期劳累</h3>
+            <p>节奏太快、总觉得消耗大，适合做每日固定的草本补给。</p>
+          </div>
+        </article>
+        <article class="scenario">
+          <div class="icon">03</div>
+          <div>
+            <h3>作息紊乱</h3>
+            <p>早晚固定时段冲调，给生活建立一个更稳定的养护仪式。</p>
+          </div>
+        </article>
+        <article class="scenario">
+          <div class="icon">04</div>
+          <div>
+            <h3>手脚偏凉</h3>
+            <p>想少喝冰冷饮品，选择一杯温水冲调的暖感草本饮。</p>
+          </div>
+        </article>
+        <article class="scenario">
+          <div class="icon">05</div>
+          <div>
+            <h3>气色管理</h3>
+            <p>从日常饮食与作息入手，配合温和滋养，慢慢照顾自己。</p>
+          </div>
+        </article>
+      </div>
+      <div class="desire">
+        <div class="desire-card"><strong>客户想要的不是概念</strong><p>而是“我这种状态适不适合、怎么喝、喝多久、怎么搭配”的具体建议。</p></div>
+        <div class="desire-card"><strong>客户担心的是没感觉</strong><p>所以页面要讲清楚饮用方法、场景和坚持逻辑，而不是只放产品图。</p></div>
+        <div class="desire-card"><strong>客户相信的是依据</strong><p>《黄帝内经》的天癸理论、检测素材、规格信息，会比空喊卖点更有信任感。</p></div>
+        <div class="desire-card"><strong>客户行动需要理由</strong><p>加微信不是为了聊天，而是领取“个人状态饮用建议”和活动方案。</p></div>
+      </div>
+    </section>
+
+    <section class="banner" aria-label="活动中心">
+      <div class="banner-inner">
+        <div>
+          <h2>ACTIVITY CENTER</h2>
+          <p>咨询灵芝姐姐，获取你的专属饮用建议、组合方案与活动福利。</p>
+        </div>
+        <a class="button primary" href="#contact">立即咨询</a>
+      </div>
+    </section>
+
+    <section class="section" id="product">
+      <div class="product-showcase">
+        <div class="product-media">
+          <img src="assets/hero-product.jpg" alt="金癸膏植物饮料产品与草本原料">
+          <div class="badge">精选原料<br>草本精华</div>
+        </div>
+        <div class="product-copy">
+          <div class="section-title" style="text-align:left;margin-bottom:18px">
+            <div class="kicker">PRODUCT</div>
+            <h2>一罐适合长期放在身边的草本饮</h2>
+          </div>
+          <p class="lead">金癸膏植物饮料以“温水冲调、日常坚持、草本滋养”为核心体验，适合上班族、宝妈、长期劳累和作息不规律人群作为日常补给选择。</p>
+          <div class="spec-list">
+            <div class="spec"><span>产品名称</span><strong>金癸膏植物饮料</strong></div>
+            <div class="spec"><span>规格</span><strong>300g/盒</strong></div>
+            <div class="spec"><span>保质期</span><strong>18个月</strong></div>
+            <div class="spec"><span>建议方式</span><strong>10g 温水冲调</strong></div>
+          </div>
+          <a class="button primary" href="#usage">查看冲调方法</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="产品特性">
+      <div class="section-title">
+        <div class="kicker">FEATURES</div>
+        <h2>把复杂养护，变成每天一杯</h2>
+        <p>参考现有金癸膏素材，我们将产品表达收束到更适合公开传播的三条主线。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="num">01</div>
+          <h3>温水冲调，轻松坚持</h3>
+          <p>无需煎煮，一次约 10g，用温水调开即可，更适合忙碌人群长期执行。</p>
+        </article>
+        <article class="feature">
+          <div class="num">02</div>
+          <h3>草本风味，浓润口感</h3>
+          <p>膏体质地浓润，搭配温水形成顺滑口感，适合替代部分冰饮和高糖饮品。</p>
+        </article>
+        <article class="feature">
+          <div class="num">03</div>
+          <h3>早晚时段，建立仪式</h3>
+          <p>资料建议早 9:00-11:00、晚 19:00-21:00 饮用，帮助用户形成稳定习惯。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="formula">
+      <div class="section">
+        <div class="section-title">
+          <div class="kicker">ANCIENT METHOD</div>
+          <h2>古方感，不是复古包装，而是一套养护逻辑</h2>
+          <p>客户看完要愿意了解，就要把产品讲成“为什么这样做”的方案，而不是只讲“这是什么”。</p>
+        </div>
+        <div class="formula-grid">
+          <article class="formula-card">
+            <h3>以“天癸”为核心</h3>
+            <p>围绕精力、状态、气色、节律与年龄感，建立更有记忆点的产品心智。</p>
+          </article>
+          <article class="formula-card">
+            <h3>以“温水冲调”为动作</h3>
+            <p>不复杂、不煎煮、不难坚持，把养护变成每天早晚都能完成的小仪式。</p>
+          </article>
+          <article class="formula-card">
+            <h3>以“长期滋养”为承诺边界</h3>
+            <p>不做神奇功效承诺，用日常草本滋养承接熬夜劳累、作息紊乱等真实场景。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="usage">
+      <div class="split">
+        <div>
+          <div class="section-title" style="text-align:left;margin-bottom:24px">
+            <div class="kicker">HOW TO DRINK</div>
+            <h2>两个推荐时段，一次 10 克</h2>
+            <p>页面保留原资料中的饮用方式，同时加入清晰的适用提醒，便于用户理解和执行。</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <strong>早</strong>
+              <div>
+                <h3>9:00-11:00</h3>
+                <p>早餐后或上午工作间隙，用温水冲调，开启一天的草本补给。</p>
+              </div>
+            </div>
+            <div class="step">
+              <strong>晚</strong>
+              <div>
+                <h3>19:00-21:00</h3>
+                <p>晚间放松时段，少喝冰饮，用一杯温润口感收束一天节奏。</p>
+              </div>
+            </div>
+            <div class="step">
+              <strong>量</strong>
+              <div>
+                <h3>每次约 10g</h3>
+                <p>可温水兑开或直接饮用。首次饮用建议从少量开始，观察个人接受度。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img src="assets/usage.jpg" alt="金癸膏温水冲调方法">
+      </div>
+    </section>
+
+    <section class="proof" id="proof">
+      <div class="section">
+        <div class="section-title">
+          <div class="kicker">QUALITY</div>
+          <h2>检测与品牌背书</h2>
+          <p>公开页面建议呈现“检测、净含量、商标、规格”等可核验信息，减少夸张功效表达，增强基础信任。</p>
+        </div>
+        <div class="proof-grid">
+          <img src="assets/inspection.jpg" alt="金癸膏出厂检验报告素材">
+          <div class="proof-list">
+            <div class="proof-item"><strong>出厂检验</strong><span>素材显示每一瓶都经得起检验，页面建议后续补充高清报告编号。</span></div>
+            <div class="proof-item"><strong>净含量合规</strong><span>资料显示规格为 300g，适合作为销售页重点规格信息。</span></div>
+            <div class="proof-item"><strong>保质期 18 个月</strong><span>方便私域、电商、直播等渠道备货和复购规划。</span></div>
+            <div class="proof-item"><strong>商标资料</strong><span>爱姨妈商标资料已在素材中出现，正式对外前建议核验品牌授权关系。</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="知识内容">
+      <div class="section-title">
+        <div class="kicker">KNOWLEDGE</div>
+        <h2>金癸膏知识区</h2>
+        <p>用内容建立信任，再用微信承接咨询，比直接硬卖更适合草本滋养类产品。</p>
+      </div>
+      <div class="articles">
+        <article class="article">
+          <img src="assets/benefits.jpg" alt="金癸膏十个日常表现素材">
+          <div>
+            <h3>为什么忙碌人群需要固定补给？</h3>
+            <p>长期熬夜、外食、压力大的人，更需要把养护变成一个低门槛动作。</p>
+          </div>
+        </article>
+        <article class="article">
+          <img src="assets/tone.jpg" alt="金癸膏气色管理素材">
+          <div>
+            <h3>气色管理从哪里开始？</h3>
+            <p>少冰冷、稳作息、固定补水和温热饮用，是更容易坚持的开始。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="cta-inner">
+        <div class="eyebrow">JOIN US</div>
+        <h2>想知道你适不适合金癸膏？先领一份“天癸养护建议”</h2>
+        <p>告诉我们你的年龄段、作息、精力状态、饮食习惯和当前困扰，我们会按“天癸养护”的思路，给你一份更适合自己的饮用建议与活动福利。</p>
+        <a class="button primary" href="javascript:void(0)">微信咨询：请替换为二维码或企微链接</a>
+        <div class="consult-flow">
+          <div>1. 说清楚你的作息和状态</div>
+          <div>2. 获取专属饮用时间与用量建议</div>
+          <div>3. 领取体验装/组合装活动方案</div>
+        </div>
+        <div class="qr-box">这里可放微信二维码、企微活码或“长按识别”图片。正式上线前建议补充客服微信与隐私提示。</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="compliance">温馨提示：本页面内容用于产品介绍和日常饮用场景说明，普通食品/饮品不代替药物和医疗建议。如有明显身体不适、孕期/哺乳期、疾病治疗期或特殊饮食禁忌，请先咨询专业人士。</div>
+  </footer>
+</body>
+</html>
